@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-015742-876D-InfinitelyManyOddDeficientKullbackLeiblerPrimitiveIntegers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is it true that infinitely many positive integers are odd, deficient, and KL-primitive? Equivalently, for every $B\\in\\mathbb{N}$, does there exist an odd positive integer $n>B$ with $\\sigma(n)<2n$ and $\\mathrm{KL}(n)\\ge 0$, such that $\\mathrm{KL}(d)<0$ for every positive divisor $d$ of $n$ with $d<n$?",
+          "title": "Are there infinitely many odd deficient KL-primitive integers?",
+          "value": "The question asks whether the logarithmic divisor sum can attain its nonnegative threshold for the first time along divisibility at arbitrarily large odd integers whose divisor sums are still below the threshold for non-deficiency."
+        },
+        "zh": {
+          "statement": "是否有无穷多个正整数同时满足奇性、亏缺和 KL 本原性？等价地，对任意 $B\\in\\mathbb{N}$，是否存在奇正整数 $n>B$，满足 $\\sigma(n)<2n$ 和 $\\mathrm{KL}(n)\\ge 0$，且对 $n$ 的每个正因子 $d<n$ 都有 $\\mathrm{KL}(d)<0$？",
+          "title": "奇数中是否有无穷多个亏缺的 KL 本原数？",
+          "value": "此问考察奇亏缺数是否能任意大，同时其对数因子和已经达到非负阈值，而每个正真因子的对数因子和仍为负。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joshua Zelinsky",
+          "Kyle Zhang"
+        ],
+        "locator": "Section Four, Question Two and Definition One, on printed and PDF page twelve. Section One defines deficiency and the logarithmic sum in Equation Six on page two.",
+        "path": "README.md",
+        "prior_credit": "Joshua Zelinsky and Kyle Zhang posed Question Two in their 2025 preprint. The Trureturing dossier on Conjecture Fifteen gives a written affirmative solution to Question Two by taking the least qualifying divisor of a deficient product of odd primes.",
+        "revision": "5f5919b06f452d7ad8c6c39492f329995cd49960",
+        "sha256": "0fe47f65a245edd1a87f1902b60d72414d47d73d03dc3fb8e57d19fe2225e26c"
+      },
+      "state": "preparing",
+      "target_digest": "1c21f4eca1c87ca2daf469177a0f8532655c7cec3984460e27c2ff4b8e478d21"
+    }
+  }
 }
